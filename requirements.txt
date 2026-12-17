@@ -1,7 +1,4 @@
 streamlit
 openai
+supabase
 python-dotenv
-imageio-ffmpeg
-pypdf
-python-docx
-Pillow
